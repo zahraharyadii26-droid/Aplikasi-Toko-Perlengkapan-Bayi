@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keranjang | Mungil & Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><span>M</span>Mungil &amp; Co.</a>
+    <nav aria-label="Menu utama">
+      <a href="index.html" >Beranda</a>
+      <a href="produk.html" >Katalog</a>
+      <a href="keranjang.html" class="aktif">Keranjang<span class="badge">0</span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <h2>Keranjang dan pemesanan</h2>
+    <div class="dua">
+      <div>
+        <div id="daftarKeranjang"></div>
+        <div class="kartu ringkas" aria-label="Ringkasan biaya">
+          <p><span>Subtotal</span><span id="rSubtotal">Rp0</span></p>
+          <p><span>Diskon</span><span id="rDiskon">-Rp0</span></p>
+          <p><span>Ongkir (gratis di atas Rp300.000)</span><span id="rOngkir">Gratis</span></p>
+          <p class="total"><span>Total</span><span id="rTotal">Rp0</span></p>
+          <form class="promo" id="formPromo">
+            <input id="kodePromo" placeholder="Kode promo" aria-label="Kode promo">
+            <button class="btn kecil" type="submit">Pakai</button>
+          </form>
+          <p id="pesanPromo"></p>
+        </div>
+      </div>
+      <form class="kartu ringkas" id="formPesan" novalidate>
+        <h3>Data pengiriman</h3>
+        <label for="nama">Nama penerima</label><input id="nama" autocomplete="name"><div class="err" id="err-nama"></div>
+        <label for="hp">Nomor HP</label><input id="hp" inputmode="numeric" placeholder="08123456789"><div class="err" id="err-hp"></div>
+        <label for="alamat">Alamat lengkap</label><textarea id="alamat" rows="3"></textarea><div class="err" id="err-alamat"></div>
+        <label for="kurir">Kurir</label>
+        <select id="kurir"><option value="">Pilih kurir</option><option>JNE</option><option>J&amp;T</option><option>SiCepat</option></select><div class="err" id="err-kurir"></div>
+        <fieldset style="border:0;padding:0;margin-top:8px"><legend style="font-weight:700">Pembayaran</legend>
+          <div class="radio">
+            <label><input type="radio" name="bayar" value="Transfer" checked> Transfer</label>
+            <label><input type="radio" name="bayar" value="COD"> Bayar di tempat</label>
+          </div></fieldset>
+        <button class="btn" type="submit" style="margin-top:16px;width:100%">Buat pesanan</button>
+      </form>
+    </div>
+  </section>
+  <section aria-labelledby="h-riw">
+    <h2 id="h-riw">Riwayat pesanan</h2>
+    <div id="riwayat"></div>
+  </section>
+</main>
+<footer><div class="wrap"><p>Mungil &amp; Co. &ndash; toko perlengkapan bayi. Proyek UAS Business Web Application Development, Universitas Pamulang.</p></div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/keranjang.js"></script></body></html>

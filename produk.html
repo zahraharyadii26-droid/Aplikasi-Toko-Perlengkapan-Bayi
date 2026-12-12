@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katalog | Mungil & Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><span>M</span>Mungil &amp; Co.</a>
+    <nav aria-label="Menu utama">
+      <a href="index.html" >Beranda</a>
+      <a href="produk.html" class="aktif">Katalog</a>
+      <a href="keranjang.html" >Keranjang<span class="badge">0</span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <h2>Katalog perlengkapan bayi</h2>
+    <div class="toolbar">
+      <input type="search" id="cari" placeholder="Cari produk, misal: botol" aria-label="Cari produk">
+      <select id="urut" aria-label="Urutkan">
+        <option value="default">Urutan awal</option><option value="murah">Harga terendah</option>
+        <option value="mahal">Harga tertinggi</option><option value="nama">Nama A-Z</option>
+      </select>
+      <span id="jumlahHasil"></span>
+    </div>
+    <div class="chips" id="chips" style="margin-bottom:26px"></div>
+    <div class="grid" id="daftarProduk"></div>
+  </section>
+</main>
+<footer><div class="wrap"><p>Mungil &amp; Co. &ndash; toko perlengkapan bayi. Proyek UAS Business Web Application Development, Universitas Pamulang.</p></div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/produk.js"></script></body></html>
